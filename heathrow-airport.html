@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stansted Airport Transfers</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #fff;
+        color: #333;
+      }
+      header {
+        background: #333;
+        padding: 15px 0;
+        text-align: center;
+        color: #fff;
+      }
+      .container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        padding: 40px 20px;
+        gap: 30px;
+        max-width: 1200px;
+        margin: auto;
+      }
+      .content {
+        flex: 1;
+        min-width: 300px;
+      }
+      .content h1 {
+        font-size: 2rem;
+        margin-bottom: 20px;
+        color:rgba(160, 28, 30, 1);
+      }
+      .content p {
+        font-size: 1.1rem;
+        line-height: 1.6;
+      }
+      .image-container {
+        flex: 1;
+        min-width: 300px;
+      }
+      .image-container img {
+        width: 100%;
+        border-radius: 8px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+      }
+      .book-btn-container {
+          text-align: right;
+          padding: 20px 40px 0 0; /* top:20px, right:40px */
+        }
+
+        .book-btn {
+          background: rgba(160, 28, 30, 1);
+          color: #fff;
+          padding: 15px 30px;
+          border: none;
+          border-radius: 30px;
+          font-size: 1rem;
+          cursor: pointer;
+          font-weight: bold;
+          box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+          transition: background 0.3s ease;
+        }
+
+        .book-btn:hover {
+          background: rgba(140, 10, 12, 1); /* slightly darker on hover */
+        }
+
+        @media (max-width: 768px) {
+          .book-btn-container {
+            text-align: center;
+            padding: 20px 0 0 0;
+          }
+
+          .book-btn {
+            right: auto;
+            transform: none;
+          }
+        }
+
+      /* Updated Footer Styles */
+        .dmFooterContainer {
+            background-color: #1f1f1f;
+            color: white;
+            padding: 20px 0 10px;
+        }
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        .footer-logo {
+            text-align: left;
+            margin-bottom: 30px;
+        }
+        .footer-logo img {
+            max-width: 236px;
+            height: auto;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+        .footer-column {
+            padding: 0 10px;
+        }
+        .footer-heading {
+            color: #A01C1E;
+            font-size: 18px;
+            margin-bottom: 15px;
+            padding-bottom: 5px;
+            border-bottom: 2px solid #A01C1E;
+            display: inline-block;
+        }
+        .footer-links {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 20px 0;
+        }
+        .footer-links li {
+            margin-bottom: 8px;
+        }
+        .footer-links a, 
+        .footer-text a {
+            color: #ccc;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        .footer-links a:hover, 
+        .footer-text a:hover {
+            color: #A01C1E;
+        }
+        .footer-text {
+            color: #ccc;
+            margin: 0 0 15px 0;
+            line-height: 1.5;
+        }
+        .footer-bottom {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid #444;
+            color: #aaa;
+            font-size: 14px;
+        }
+        
+        @media (max-width: 768px) {
+            .card {
+                width: 90%;
+            }
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+            .footer-column {
+                margin-bottom: 25px;
+            }
+        }
+         header {
+            background: #333;
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            margin: 0;
+            padding: 0;
+            flex-wrap: wrap;
+        }
+        nav ul li {
+            margin: 5px 15px;
+        }
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+        nav ul li a:hover, nav ul li a[aria-current="page"] {
+            color:rgba(160, 28, 30, 1);
+        }
+        h1 {
+            text-align: center;
+            margin: 40px 10px 20px;
+            font-size: 2.5rem;
+            color: #333;
+        }
+    </style>
+  </head>
+  <body>
+    <header>
+    <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about-us.html">About Us</a></li>
+                <li><a href="airport-transfers.html" aria-current="page">Airport Transfers</a></li>
+                <li><a href="driver-with-us.html">Driver With Us</a></li>
+                <li><a href="corporate-accounts.html">Corporate Accounts</a></li>
+                <li><a href="contact-us.html">Contact Us</a></li>
+                <li><a href="book-a-cab.html">Book a Cab</a></li>
+                <li><a href="price-list.html">Price List</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="book-btn-container">
+      <button class="book-btn" onclick="window.location.href='book-a-cab.html'">
+          Book Now
+      </button>
+    </div>
+
+    <div class="container">
+        <div class="content">
+            <h1>Heathrow Airport Transfers</h1>
+            <p>
+                We provide reliable and comfortable transfers to and from Heathrow Airport.
+                Our professional drivers ensure timely pickups and drop-offs, making your journey stress-free.
+                Whether you're traveling for business or leisure, we guarantee a smooth and safe ride every time.
+            </p>
+        </div>
+        <div class="image-container">
+            <img src="images/1.png.jpeg" alt="Heathrow Airport Transfer" />
+        </div>
+    </div>
+
+    <div class="dmFooterContainer">
+        <div class="f_hcontainer dmFooter p_hfcontainer">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="/"><img src="images/canva3.png" alt="RideOn Minicabs Logo"></a>
+                </div>
+                
+                <div class="footer-grid">
+                    <!-- Quick Links -->
+                    <div class="footer-column">
+                        <h3 class="footer-heading">QUICK LINKS</h3>
+                        <ul class="footer-links">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about-us.html">About Us</a></li>
+                            <li><a href="contact-us.html">Contact Us</a></li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Services & Offices -->
+                    <div class="footer-column">
+                        <h3 class="footer-heading">SERVICES</h3>
+                        <ul class="footer-links">
+                            <li><a href="airport-transfers.html">Airport Transfers</a></li>
+                        </ul>
+                        
+                        <h3 class="footer-heading">OFFICES</h3>
+                        <p class="footer-text">05 Wadsworth Road, Perivale, Greenford</p>
+                        
+                        <h3 class="footer-heading">WORK WITH US</h3>
+                        <ul class="footer-links">
+                            <li><a href="driver-with-us.html">Mini Buses</a></li>
+                            <li><a href="driver-with-us.html">Private Hire Drivers</a></li>
+                            <li><a href="driver-with-us.html">Courier Drivers</a></li>
+                            <li><a href="driver-with-us.html">Minicab Drivers Wanted for London</a></li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Legal -->
+                    <div class="footer-column">
+                        <h3 class="footer-heading">LEGAL & POLICIES</h3>
+                        <ul class="footer-links">
+                            <li><a href="/terms-and-conditions">Terms & Conditions</a></li>
+                            <li><a href="/privacy-policy">Privacy Policy</a></li>
+                            <li><a href="/privacy-policy#CookiePolicy">Cookie Policy</a></li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Contact -->
+                    <div class="footer-column">
+                        <h3 class="footer-heading">CONTACT</h3>
+                        <p class="footer-text">05 Wadsworth Road, Perivale, Greenford, UB6 7JD</p>
+                        <p class="footer-text"><strong>Phone:</strong> <a href="tel:02035048169">020 3504 8169</a></p>
+                        <p class="footer-text"><strong>Email:</strong> <a href="mailto:bookings@rideonminicabs.com">bookings@rideonminicabs.com</a></p>
+                    </div>
+                </div>
+                
+                
+            </div>
+        </div>
+      </div>
+  </body>
+</html>
